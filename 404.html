@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>找不到頁面 (404) | 利盟租車</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#1D4ED8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" href="/img/uploads/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="/style.css" />
+  <style>
+    .not-found-section {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--light);
+      text-align: center;
+      padding: clamp(48px, 8vw, 96px) 0;
+    }
+    .not-found-card {
+      max-width: 600px;
+      margin: 0 auto;
+      background: var(--white);
+      padding: clamp(32px, 5vw, 56px);
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-color);
+    }
+    .not-found-code {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(4rem, 10vw, 6rem);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    .not-found-title {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      margin: 0 0 12px;
+      color: var(--dark);
+    }
+    .not-found-desc {
+      color: var(--gray);
+      line-height: 1.7;
+      margin: 0 0 28px;
+    }
+    .not-found-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="main-header" role="banner">
+    <div class="container header-inner">
+      <a href="/index.html" class="brand-logo" aria-label="利盟租車首頁">
+        <img src="/img/uploads/logo.png" alt="利盟租車 Logo" />
+      </a>
+      <nav class="main-nav" aria-label="主選單">
+        <ul class="nav-list">
+          <li><a href="/index.html">首頁</a></li>
+          <li><a href="https://v-limo.app/">線上訂車</a></li>
+          <li><a href="/貨車出租.html">貨車出租</a></li>
+          <li><a href="/露營車出租.html">露營車出租</a></li>
+          <li><a href="/聯絡我們.html">聯絡我們</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="/聯絡我們.html" class="btn btn-primary">立即預約</a>
+        <button class="mobile-nav-toggle" aria-label="開啟選單" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-nav-overlay">
+    <nav class="mobile-nav-menu" aria-label="行動版選單">
+      <div class="mobile-nav-header">
+        <a href="/index.html" class="mobile-brand-logo">
+          <img src="/img/uploads/logo.png" alt="利盟租車 Logo" />
+        </a>
+        <button class="mobile-nav-close" aria-label="關閉選單">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="/index.html"><i class="fas fa-home"></i>首頁</a></li>
+        <li><a href="https://v-limo.app/"><i class="fas fa-shopping-cart"></i>線上訂車</a></li>
+        <li><a href="/貨車出租.html"><i class="fas fa-truck"></i>貨車出租</a></li>
+        <li><a href="/露營車出租.html"><i class="fas fa-campground"></i>露營車出租</a></li>
+        <li><a href="/聯絡我們.html"><i class="fas fa-envelope"></i>聯絡我們</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <section class="not-found-section">
+      <div class="container">
+        <div class="not-found-card">
+          <div class="not-found-code">404</div>
+          <h1 class="not-found-title">找不到您要前往的頁面</h1>
+          <p class="not-found-desc">
+            您輸入的網址可能已變更、移除或暫時無法使用。<br />
+            您可以返回首頁，或直接選擇以下服務項目：
+          </p>
+          <div class="not-found-actions">
+            <a href="/index.html" class="btn btn-primary">
+              <i class="fas fa-home"></i> 返回首頁
+            </a>
+            <a href="/露營車出租.html" class="btn btn-secondary">
+              <i class="fas fa-campground"></i> 露營車出租
+            </a>
+            <a href="/貨車出租.html" class="btn btn-secondary">
+              <i class="fas fa-truck"></i> 貨車出租
+            </a>
+            <a href="/聯絡我們.html" class="btn btn-secondary">
+              <i class="fas fa-phone"></i> 聯絡我們
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-meta">
+      <div class="container">
+        <div class="meta-inner">
+          <p class="copyright">Copyright © 利盟小客車租賃有限公司</p>
+          <ul class="meta-links">
+            <li><a href="/隱私權政策.html">隱私權政策</a></li>
+            <li><a href="/服務條款.html">服務條款</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
