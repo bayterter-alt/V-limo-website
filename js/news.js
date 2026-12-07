@@ -179,12 +179,14 @@ class NewsManager {
     }
 
     let paginationHTML = '';
+    const prevText = this.currentLang === 'en' ? 'Previous' : '上一頁';
+    const nextText = this.currentLang === 'en' ? 'Next' : '下一頁';
     
     // 上一頁按鈕
     if (this.currentPage > 1) {
       paginationHTML += `
         <button class="pagination-btn" data-page="${this.currentPage - 1}">
-          <i class="fas fa-chevron-left"></i> 上一頁
+          <i class="fas fa-chevron-left"></i> ${prevText}
         </button>
       `;
     }
@@ -202,7 +204,7 @@ class NewsManager {
     if (this.currentPage < totalPages) {
       paginationHTML += `
         <button class="pagination-btn" data-page="${this.currentPage + 1}">
-          下一頁 <i class="fas fa-chevron-right"></i>
+          ${nextText} <i class="fas fa-chevron-right"></i>
         </button>
       `;
     }
@@ -439,9 +441,12 @@ class NewsManager {
   showError() {
     const newsContainer = document.getElementById('news-list');
     if (newsContainer) {
+      const errorText = this.currentLang === 'en'
+        ? 'An error occurred while loading news. Please try again later.'
+        : '載入新聞資料時發生錯誤，請稍後再試。';
       newsContainer.innerHTML = `
         <div class="news-error">
-          <p>載入新聞資料時發生錯誤，請稍後再試。</p>
+          <p>${errorText}</p>
         </div>
       `;
     }

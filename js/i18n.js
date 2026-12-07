@@ -518,8 +518,8 @@ class I18nManager {
             weekday: '平日租金',
             weekend: '假日租金',
             per24h: '/24H（兩天一夜）',
-            'weekday.note': '星期一至星期四',
-            'weekend.note': '星期五六日，政府公告之國定假日及連續假日',
+            weekday_note: '星期一至星期四',
+            weekend_note: '星期五六日，政府公告之國定假日及連續假日',
             overtime: '逾時還車計價：',
             overtime_val: '400元/每小時',
             overdue: '逾期加收費用：',
@@ -603,6 +603,74 @@ class I18nManager {
             subtitle: '無論是大量物品搬運、趟送貨物、臨時調車或短期專案，我們都為您準備就緒。備有多款廂車、貨卡與3.5T大貨車，租期彈性，為您提供最高效的解決方案。',
             cta1: '查看車款與價目',
             cta2: '了解租賃規範'
+          },
+          pricing: {
+            title: '車款與價目',
+            subtitle: '請注意：下列價目為新台幣，實際以當日庫存與現場說明為準。超時與費率規則依各車款卡片標示為準。',
+            tabs: {
+              all: '全部車款',
+              small: '廂車 / 小型',
+              canvas: '貨卡 / 帆布',
+              large: '3.5T / 大貨車',
+              acc: '配件加購'
+            }
+          },
+          common: {
+            period24: '/ 24H 定價',
+            periodUse: '/ 次',
+            specsTitle: '主要規格',
+            overtime250: '超時 1 小時 +$250',
+            overtime300: '超時 1 小時 +$300',
+            overtime500: '超時 1 小時 +$500',
+            desc1h: '逾時未滿 1 小時，以 1 小時計價；逾時超過 1 小時，以 24 小時計價。',
+            desc6h: '逾時未滿 1 小時，以 1 小時計價；逾時超過 6 小時，以 24 小時計價。',
+            btnBook: '立即預訂',
+            btnAdd: '加購',
+            btnRules: '規範'
+          },
+          badges: {
+            auto: '自排',
+            canvas: '帆布',
+            ton5: '5噸',
+            acc: '配件'
+          },
+          chips: {
+            auto: '自排',
+            frontCam: '前行車紀錄器',
+            rearCam: '後倒車顯影',
+            dualCam: '前/後行車紀錄',
+            dashcam: '行車記錄器',
+            tailLift: '升降尾門',
+            cruise: '定速系統',
+            canvas5: '五面開帆布',
+            visionAssist: '視野輔助系統',
+            antiUnderrun: '防捲入裝置',
+            singleGate: '單尾門',
+            longDualGate: '升降加長雙折尾門'
+          },
+          cards: {
+            transAT: '自排 / AT',
+            delicaVan: { name: 'Mitsubishi DELICA 廂車', trans: '自排' },
+            veryca: { name: '中華菱利' },
+            delica: { name: '中華得利卡' },
+            delica271: { name: '中華得利卡 2.71T' },
+            hino300: { name: 'HINO 300 5噸14呎', trans: '<自排/AT><六期環保>' },
+            porter: { name: '現代 小霸王' },
+            trolley: {
+              name: '配件：手推車',
+              desc: '圖片僅供參考，顏色樣式請依現場實際租借為主。'
+            }
+          },
+          terms: {
+            title: '租賃規範 (重點摘要)',
+            li1: '價目以新台幣計價，車況/配備以現場實車為準；部分車款之超時計價門檻不同，請以各車款卡片內說明為準。',
+            li2: '逾時未滿 1 小時以 1 小時計價；逾時超過 6 小時通常以 24 小時計價（若該車款標示為「超過 1 小時」則依該車款規則）。',
+            li3: '常見超時加價（僅供參考）：$250～$400/時，實際依車款卡片標示及現場契約。',
+            li4: '若需加購配件（如手推車、帆布、升降尾門使用等）或長租報價，請於預約時註明。',
+            li5: '取還車流程、保險/押金與事故處理方式依合約與現場人員說明執行。',
+            ctaTitle: '需要協助或立即預約？',
+            ctaDesc: '告訴我們您的載重、尺寸需求與搬運環境，我們將為您快速媒合最適合的車款。',
+            ctaBtn: '聯絡我們'
           }
         },
 
@@ -830,6 +898,114 @@ class I18nManager {
             title: '提示：',
             content: '查詢到航班資訊後，點擊「使用此航班資訊預約接送」按鈕，系統將自動跳轉至預約表單並填入航班資訊，您只需補充姓名、聯絡方式等基本資料即可完成預約。'
           }
+        },
+
+        // 服務條款頁面
+        terms: {
+          title: '服務條款',
+          intro: '當您在線上訂車點選「同意」，表示已同意遵守「服務條款」及「隱私權政策」，為確保您的權益，請詳閱以下服務條款。',
+          disclaimerLabel: '重要聲明：',
+          disclaimerText: '如訂車人非乘客本人，訂車人將居於代理人地位，亦即有義務充分告知乘客本人各行程訂車須知與限制約定，在預約完成後其法律效力及於乘客本人，本公司不接受事後乘客本人以不知或未瞭解等事由做為抗辯理由。',
+          s1: { title: '一、網路訂車付款方式', p1: '本系統為24小時全天開放，付款方式分為「乘車時付現金給司機」及「信用卡付款(預約前付費)」。' },
+          s2: { title: '二、送機乘車', p1: '乘車地點依網頁上所填寫的地址為準，司機會在預約時間前10分鐘抵達地址(如有加點以第一點為準)，司機會依照約的時間等候乘客30分鐘，如果30分鐘後仍未連繫上乘客，司機會先行離開，如果仍需要服務，請聯繫客服。', note: '※ 如未能於預約乘車時間前與訂車人取得連繫者，本公司有權取消此次訂車服務！' },
+          s3: { title: '三、接機乘車', p1: '乘車地點依網頁上所填寫機場之入境候車處為準，司機會依照約的時間等候乘客30分鐘，如果30分鐘後仍未連繫上乘客，司機會先行離開，如果仍需要服務，請聯繫客服。', note: '※ 如未能於乘車前與訂車人取得連繫者，本公司有權取消此次訂車服務！' },
+          s4: { title: '四、點對點接送服務', p1: '乘車地點依網頁上所填寫的地址為準，司機會在預約時間前10分鐘抵達地址(如有加點以第一點為準)，司機會依照約的時間等候乘客30分鐘，如果30分鐘後仍未連繫上乘客，司機會先行離開，如果仍需要服務，請聯繫客服。', note: '※ 如未能於乘車前與訂車人取得連繫者，本公司有權取消此次訂車服務！' },
+          s5: { title: '五、包車或特殊規格車種需求', p1: '如有包車或特殊規格車種需求請致電本公司會有專員服務。' },
+          s6: {
+            title: '六、更改訂車資料',
+            p1: '訂單成立後無法自行更改時間，如欲更改請聯繫客服中心修改資料。',
+            li1: '變更事宜，至遲應於乘車時間48小時前完成變更。',
+            li2: '變更資料為「人數增加」或「行李箱數量增加」原車型無法承載，需升級更大的車款。',
+            li3: '如為信用卡付款之訂單在辦理變更資料後，其差額補收及退還方式：',
+            li3a: '訂單變更後之總車資低於原車資時，車資差額將退回原付款之信用卡帳戶。',
+            li3b: '訂單變更後之總車資高於原車資時，車資款差額將於乘車時以現金收取費用。',
+            note: '※ 信用卡退費作業流程需 2-3 個工作天（扣除假日期間）'
+          },
+          s7: {
+            title: '七、乘車時需遵守及配合下列事項',
+            li1: '車輛行駛時乘客應依「汽車駕駛人及乘客繫安全帶實施及宣導辦法」規定使用安全帶。',
+            li2: '車輛行駛時乘客應依「小型車附載幼童安全乘坐實施及宣導辦法」規定使用嬰兒座椅。'
+          },
+          s8: { title: '八、取消訂車', p1: '需於預約乘車服務時間前48小時取消訂車，請利用本公司聯繫窗口，聯繫客服中心辦理取消作業，不需任何手續費。' },
+          s9: { title: '九、會員帳號及密碼', p1: '凡經本公司同意成為本訂車平台會員者，均可自行建立之一組帳號及密碼，每一個人會員僅得申請一組帳號及密碼。' },
+          s10: { title: '十、會員資料之提供', p1: '您同意提供並維持正確、精確、最新及完整的個人資料，若您提供任何錯誤、不實、過時或不完整的資料，或者本公司有合理理由懷疑個人基本資料為錯誤、不實、過時或不完整，本公司有權終止您的帳號並暫停本服務，並拒絕您於現在和未來使用本服務之全部或一部分。' },
+          s11: { title: '十一、會員規範之修改', p1: '本公司保留隨時修改本會員規範之權利，將於修改會員規範時，於本網站首頁公告之，不另作會員個別通知。如果會員不同意修改的內容，請勿繼續使用本網站服務。如會員繼續使用本網站服務，即視為會員已同意接受修改後之會員規範。預約完成後即為本公司之基礎會員，如須方便查詢紀錄等服務須註冊為註冊會員，方可完整體驗會員服務之便利性。' },
+          s12: {
+            title: '十二、服務之停止',
+            p1: '於發生下列情形之一時，本公司有權停止或中斷提供服務：',
+            li1: '乘車人數增加，並超過可乘載人數(超載)，為了確保司機跟乘客安全，違反法規情況下，司機有權拒載，並連繫公司取消訂單。',
+            li2: '對本訂車平台之電子通信設備進行必要之保養及施工時。',
+            li3: '由於天災等不可抗力之因素致使無法提供服務時。',
+            li4: '會員應了解並同意，本公司雖盡力維持本訂車平台之正常運作，但仍可能因故導致全部或一部分之系統中斷、暫時無法使用、遲延、資料傳輸或儲存上之錯誤、或遭第三人侵入系統篡改或偽造變造資料等，會員不得因此要求任何補償或賠償。',
+            li5: '因訂單資料不正確，導致無法連繫訂車人或乘客時，不得因此要求任何補償或賠償。'
+          },
+          s13: { title: '十三、風險承擔', p1: '會員同意使用本訂車平台各項服務係基於會員的個人意願，並同意自負風險。' },
+          s14: { title: '十四、保管及通知義務', p1: '會員有義務妥善保管在本訂車平台之帳號與密碼，並為使用該帳號與密碼登入系統後所進行負責。為維護會員自身權益，請勿將帳號與密碼洩露或提供予第三之一切活動人知悉，或出借或轉讓他人使用。若會員發現帳號或密碼遭人非法使用或有任何異常破壞使用安全之情形時，應立即通知本公司。' },
+          s15: {
+            title: '十五、會員資料保護',
+            p1: '會員所登錄或留存之個人資料，除下列情況外，同意本公司在未獲得會員同意前，不對外揭露會員之姓名、地址、電子郵件地址及其他依法受保護之個人資料：',
+            li1: '基於法律之規定。',
+            li2: '受司法機關或其他有權機關基於法定程序之要求。',
+            li3: '為保障本公司之財產及權益。',
+            li4: '為維護其他會員或第三人之人身安全所採取之必要措施。'
+          },
+          s16: { title: '十六、會員資料之使用', p1: '會員登錄留存之資料，本公司得於前條【會員資料保護】之前提下，於合理範圍內使用相關會員資料、或為其他合法之使用。' },
+          s17: { title: '十七、賠償責任限制', p1: '本公司對於會員使用各項服務、或無法使用各項服務所產生之任何直接、間接、衍生、或特別損害，不負任何賠償責任。若會員使用之服務係有對價者，本公司於會員所付之對價範圍內，負賠償責任，惟依法不得限制賠償責任者，則該限制規定不予適用。' },
+          s18: { title: '十八、連結', p1: '在網站或所有服務相關網頁上所提供之所有連結，可能連結到其他個人、公司或組織之網站，提供該等連結之目的，僅係為便利會員自行搜集或取得資訊，本公司對於被連結之該等個人、公司或組織之網站上所提供之產品、服務或資訊，既不擔保其真實性、完整性、即時性或可信度，該等個人、公司或組織亦不因此而當然與本網站有任何僱佣、委任、代理、合夥或其他類似之關係。' },
+          s19: { title: '十九、個別條款之效力', p1: '本同意書所定之任何會員條款之全部或一部分無效時，不影響其他條款之效力。' },
+          general: {
+            title: '一般聲明',
+            p1: '利盟小客車租賃有限公司保留隨時修改本條款的權利，修改後的條款將公佈在本網站上，不另外個別通知。如果您繼續在本網站進行交易，就表示您已經了解、並同意遵守修改後的約定條款。',
+            p2: '我們可能不定時更改我們的全部或部分的服務，及有權修改這些條款及細則，並保留權利在我們的網站發佈已修訂的條款及細則。如您繼續取用或使用我們的服務，即表示您確認您同意已修訂的使用條款。'
+          }
+        },
+
+        // 隱私權政策頁面
+        privacy: {
+          title: '隱私權政策',
+          intro: '為保護您的隱私權，請您詳細閱讀以下有關利盟小客車租賃有限公司之「隱私權政策」，請注意本《隱私權政策》將不定時變更。我們不會在未經您同意的情況下，削減本《隱私權政策》賦予您的權利，並且會隨時在利盟小客車租賃有限公司登載最新版本的《隱私權政策》，提供您隨時查閱。',
+          s1: {
+            title: '一、個人資料蒐集、處理、利用及修改',
+            h1: '1. 個人資料之蒐集與目的',
+            p1: '在您下載使用利盟小客車租賃有限公司相關服務時，軟體系統將依您所要求的服務內容，擷取提供該等服務所必須蒐集之可供辨識個人之資料，倘若您不同意提供上述個人資料，請勿繼續使用利盟小客車租賃有限公司服務。',
+            h2: '2. 個人資料之處理及利用',
+            p2: '當系統擷取您的個人資料時起至您要求刪除時止，您的個人資料會被我們蒐集、並安全地集體儲存在利盟小客車租賃有限公司資料庫系統中，供軟體系統使用、處理，用以進行科技管理、資(通)訊業務與資料庫管理。利盟小客車租賃有限公司亦可能將個人資料與其他資料合併，用以提供並改進或開發我們的服務、內容及廣告。舉例而言，我們會將您的個人資料作為以下之處理及利用：',
+            li1: '利盟小客車租賃有限公司為服務營運與管理之需求，使用您的個人資料，例如：稽核、資料分析及研究等，以改進利盟小客車租賃有限公司之服務及客戶溝通，通知您有關利盟小客車租賃有限公司軟體系統最新服務公告以及最新訊息。',
+            li2: '協助我們開發、交付及改進我們的服務、內容及廣告。',
+            li3: '傳送重要通知，例如有關重大訊息或使用條款或政策修改之通知，但這並不代表我們因此有將各種訊息逐一通知您的義務。',
+            h3: '3. 個人資料之修改',
+            p3: '您可隨時修改個人利盟小客車租賃有限公司帳號資料，但不得假冒他人，或冒用他人名義。',
+            h4: '4. 個人資料之刪除',
+            p4: '您可隨時要求刪除您的帳號及內含的個人資料，在您要求刪除帳號及個人資訊後，依系統運作流程經過一段時間才會從伺服器中完全刪除，而我們的備份系統為避免利用利盟小客車租賃有限公司進行詐騙或違法行為將保留其檔案備份。',
+            h5: '5. 您得以書面主張下列權利',
+            r1: '查詢或請求閱覽。',
+            r2: '請求製給複製本。',
+            r3: '請求補充或更正。',
+            r4: '請求停止蒐集、處理或利用。',
+            r5: '請求刪除。'
+          },
+          s2: {
+            title: '二、個人資訊的揭露',
+            p1: '除了下述情況，或依據相關法律或政府機構之命令外，在未獲得您的同意之前，利盟小客車租賃有限公司不會向任何第三人販賣、出租、交易或轉讓您所提供的個人資料、流量資料或通訊內容：',
+            li1: '任何您自願在個人資料中公開，在聊天室、討論區中透露、張貼的資訊或評論，將有可能被他人轉貼或使用。',
+            li2: '利盟小客車租賃有限公司依法律規定或為主張權利或對任何指控提出抗辯、為保護利盟小客車租賃有限公司的利益、打擊詐欺、執行我們的政策、保護第三人的合法權利、財產或為安全需要而揭露您的個人資料。',
+            li3: '為了向您提供您所要求的利盟小客車租賃有限公司服務，利盟小客車租賃有限公司會依實際狀況，與利盟小客車租賃有限公司之關係企業或合作廠商分享您的個人資料與流量資訊，利盟小客車租賃有限公司將要求其關係企業或合作廠商遵守相關法律，並採取適當的措施來保護您的個人資料與流量資訊，但利盟小客車租賃有限公司並不因此為關係企業或合作廠商之行為承擔法律責任。',
+            li4: '利盟小客車租賃有限公司之服務可能顯示合作廠商之品牌，若您註冊或使用該合作廠商之服務時，您同意讓利盟小客車租賃有限公司與合作廠商使用您的個人資料。',
+            li5: '在取得您同意之下，利盟小客車租賃有限公司得使用您在利盟小客車租賃有限公司所持有的帳號中所有活動之詳細資訊，包括但不限於流量資訊、任何通訊及交易之詳細資料。您可以隨時撤回同意。',
+            li6: '若日後利盟小客車租賃有限公司轉換經營者，被第三人收購或合併，利盟小客車租賃有限公司將依法移交您的個人資料，倘若因此適用不同隱私權政策者，利盟小客車租賃有限公司將事先通知您。'
+          },
+          s3: {
+            title: '三、聯絡與溝通',
+            li1: '利盟小客車租賃有限公司有時會要求您提供有關使用經驗的資訊，這些資訊將用於衡量與改善品質。您在任何時候都沒有提供上述資料的義務。',
+            li2: '凡是在利盟小客車租賃有限公司透過回饋意見表或調查而主動送出的任何及全部資訊，將會被用來審查所回饋的意見和改善利盟小客車租賃有限公司軟體及系統。',
+            li3: '利盟小客車租賃有限公司可能會針對服務問題與您聯絡，傳送相關訊息。利盟小客車租賃有限公司得以利盟小客車租賃有限公司軟體或簡訊進行通知，使您知悉關於使用利盟小客車租賃有限公司軟體、系統的服務公告、管理訊息、最終求償資訊，包括但不限於侵犯第三方權利的侵權求償。您不能選擇拒絕接受上述訊息。',
+            li4: '利盟小客車租賃有限公司可能以利盟小客車租賃有限公司軟體或簡訊，通知您有關利盟小客車租賃有限公司服務最新訊息，或是其他利盟小客車租賃有限公司相關資訊。若您不願意接受上述訊息，請告知我們。',
+            li5: '如果您註冊或使用利盟小客車租賃有限公司的聯名品牌服務，您收到的電子郵件或簡訊，可能由我們的合作夥伴廠商以利盟小客車租賃有限公司的名義發出。'
+          },
+          s4: {
+            title: '四、聯繫我們',
+            p1: '如果您有任何關於隱私權政策的問題，請隨時利用利盟小客車租賃有限公司網站系統或撥打公司電話將意見回饋給我們；公司連絡電話:+886-4-25208777。'
+          }
         }
       },
 
@@ -1002,8 +1178,8 @@ class I18nManager {
             weekday: 'Weekday Rate',
             weekend: 'Weekend Rate',
             per24h: '/24H (2 Days 1 Night)',
-            'weekday.note': 'Monday to Thursday',
-            'weekend.note': 'Friday, Saturday, Sunday, and Public Holidays',
+            weekday_note: 'Monday to Thursday',
+            weekend_note: 'Friday, Saturday, Sunday, and Public Holidays',
             overtime: 'Late Return Fee:',
             overtime_val: 'NT$ 400 / hour',
             overdue: 'Overdue Charge:',
@@ -1268,8 +1444,8 @@ class I18nManager {
             weekday: 'Weekday Rate',
             weekend: 'Weekend Rate',
             per24h: '/24H (2 Days 1 Night)',
-            'weekday.note': 'Monday to Thursday',
-            'weekend.note': 'Friday, Saturday, Sunday, and Public Holidays',
+            weekday_note: 'Monday to Thursday',
+            weekend_note: 'Friday, Saturday, Sunday, and Public Holidays',
             overtime: 'Late Return Fee:',
             overtime_val: 'NT$ 400 / hour',
             overdue: 'Overdue Charge:',
@@ -1353,6 +1529,74 @@ class I18nManager {
             subtitle: 'Whether for bulk cargo transport, deliveries, temporary transfers, or short-term projects, we are ready to serve you. With various vans, cargo trucks, and 3.5T large trucks, flexible rental periods provide the most efficient solution for you.',
             cta1: 'View Vehicles & Pricing',
             cta2: 'Rental Terms'
+          },
+          pricing: {
+            title: 'Vehicles & Pricing',
+            subtitle: 'Note: All prices below are in NTD and subject to daily availability and on-site confirmation. Overtime rates follow each vehicle card\'s terms.',
+            tabs: {
+              all: 'All Vehicles',
+              small: 'Van / Small',
+              canvas: 'Pickup / Canvas',
+              large: '3.5T / Large Truck',
+              acc: 'Accessories'
+            }
+          },
+          common: {
+            period24: '/ 24H Rate',
+            periodUse: '/ Trip',
+            specsTitle: 'Key Specs',
+            overtime250: 'Overtime +$250 / hr',
+            overtime300: 'Overtime +$300 / hr',
+            overtime500: 'Overtime +$500 / hr',
+            desc1h: 'Under 1 hr overtime charged as 1 hr; over 1 hr charged as 24 hrs.',
+            desc6h: 'Under 1 hr overtime charged as 1 hr; over 6 hrs charged as 24 hrs.',
+            btnBook: 'Book Now',
+            btnAdd: 'Add-on',
+            btnRules: 'Terms'
+          },
+          badges: {
+            auto: 'Auto',
+            canvas: 'Canvas',
+            ton5: '5 Ton',
+            acc: 'Accessory'
+          },
+          chips: {
+            auto: 'Auto',
+            frontCam: 'Front Dashcam',
+            rearCam: 'Rear Camera',
+            dualCam: 'Front/Rear Dashcam',
+            dashcam: 'Dashcam',
+            tailLift: 'Hydraulic Tailgate',
+            cruise: 'Cruise Control',
+            canvas5: '5-Side Canvas',
+            visionAssist: 'Blind-Spot Vision',
+            antiUnderrun: 'Side Underrun Guard',
+            singleGate: 'Single Tailgate',
+            longDualGate: 'Extended Bi-Fold Tailgate'
+          },
+          cards: {
+            transAT: 'Auto / AT',
+            delicaVan: { name: 'Mitsubishi DELICA Van', trans: 'Auto' },
+            veryca: { name: 'CMC Veryca' },
+            delica: { name: 'CMC Delica' },
+            delica271: { name: 'CMC Delica 2.71T' },
+            hino300: { name: 'HINO 300 5-Ton 14ft', trans: '<AT><Euro 6>' },
+            porter: { name: 'Hyundai Porter' },
+            trolley: {
+              name: 'Accessory: Hand Trolley',
+              desc: 'Images are for reference only; actual color and style are subject to on-site availability.'
+            }
+          },
+          terms: {
+            title: 'Rental Terms (Key Summary)',
+            li1: 'All prices are in NTD and subject to actual vehicle availability; overtime thresholds vary by vehicle, please refer to each card.',
+            li2: 'Overtime under 1 hr is charged as 1 hr; over 6 hrs is generally charged as 24 hrs (unless marked as "over 1 hr" on the card).',
+            li3: 'Typical overtime fee (for reference): $250–$400/hr, subject to vehicle card and on-site contract.',
+            li4: 'Please specify in advance if you need add-on accessories (e.g., hand trolley, canvas, hydraulic tailgate) or long-term quotes.',
+            li5: 'Pickup/return procedures, insurance/deposit, and incident handling follow the rental agreement and staff instructions.',
+            ctaTitle: 'Need Assistance or Ready to Book?',
+            ctaDesc: 'Tell us your payload, size requirements, and moving environment, and we will quickly match you with the best vehicle.',
+            ctaBtn: 'Contact Us'
           }
         },
 
@@ -1590,6 +1834,114 @@ class I18nManager {
           notice: {
             title: 'Note:',
             content: 'After finding your flight information, click the "Use This Flight Info to Book Transfer" button. The system will automatically redirect to the booking form with flight details pre-filled. You only need to provide your name, contact information, and other basic details to complete the booking.'
+          }
+        },
+
+        // Terms of Service Page
+        terms: {
+          title: 'Terms of Service',
+          intro: 'By clicking "Agree" during online booking, you agree to comply with our "Terms of Service" and "Privacy Policy". Please read the following terms carefully to protect your rights.',
+          disclaimerLabel: 'Important Notice:',
+          disclaimerText: 'If the person making the reservation is not the passenger, the booker acts as an agent and is obligated to fully inform the passenger of all booking notices and restrictions. Once the reservation is completed, its legal effect applies to the passenger, and the company will not accept claims of unawareness or misunderstanding as a defense.',
+          s1: { title: '1. Online Booking Payment Methods', p1: 'This system is open 24/7. Payment methods include "Pay cash to the driver upon pickup" and "Credit card payment (prepaid before reservation)".' },
+          s2: { title: '2. Airport Drop-off Service', p1: 'The pickup location is based on the address filled in on the website. The driver will arrive 10 minutes before the scheduled time (for multi-stop pickups, based on the first stop) and wait for 30 minutes. If the passenger cannot be reached after 30 minutes, the driver will depart. Please contact customer service if you still need service.', note: '* If we are unable to contact the booker before the scheduled pickup time, the company reserves the right to cancel the reservation!' },
+          s3: { title: '3. Airport Pickup Service', p1: 'The pickup location is based on the airport arrival waiting area specified on the website. The driver will wait for 30 minutes from the scheduled time. If the passenger cannot be reached after 30 minutes, the driver will depart. Please contact customer service if you still need service.', note: '* If we are unable to contact the booker before pickup, the company reserves the right to cancel the reservation!' },
+          s4: { title: '4. Point-to-Point Transfer Service', p1: 'The pickup location is based on the address filled in on the website. The driver will arrive 10 minutes before the scheduled time (for multi-stop pickups, based on the first stop) and wait for 30 minutes. If the passenger cannot be reached after 30 minutes, the driver will depart. Please contact customer service if you still need service.', note: '* If we are unable to contact the booker before pickup, the company reserves the right to cancel the reservation!' },
+          s5: { title: '5. Chartered Tours or Special Vehicle Requests', p1: 'For chartered tours or special vehicle specifications, please call our company and a specialist will assist you.' },
+          s6: {
+            title: '6. Modifying Booking Information',
+            p1: 'Once an order is confirmed, you cannot change the time yourself. Please contact customer service to modify your booking details.',
+            li1: 'Any changes must be completed at least 48 hours before the scheduled pickup time.',
+            li2: 'If changes involve "additional passengers" or "additional luggage" that exceed the original vehicle capacity, an upgrade to a larger vehicle is required.',
+            li3: 'For credit card orders, fare differences after modification are handled as follows:',
+            li3a: 'If the modified total fare is lower than the original fare, the difference will be refunded to the original credit card.',
+            li3b: 'If the modified total fare is higher than the original fare, the difference will be collected in cash upon pickup.',
+            note: '* Credit card refunds take 2–3 business days to process (excluding holidays).'
+          },
+          s7: {
+            title: '7. Passenger Rules During the Ride',
+            li1: 'Passengers must wear seatbelts in accordance with traffic safety regulations while the vehicle is in motion.',
+            li2: 'Young children must use child safety seats in accordance with applicable small-vehicle child passenger regulations.'
+          },
+          s8: { title: '8. Cancelling a Reservation', p1: 'Cancellations must be made at least 48 hours before the scheduled pickup time by contacting our customer service center; no handling fee will be charged.' },
+          s9: { title: '9. Member Account and Password', p1: 'Anyone approved as a member of this booking platform may create one account and password. Each individual member may only apply for one account and password.' },
+          s10: { title: '10. Provision of Member Information', p1: 'You agree to provide and maintain accurate, current, and complete personal information. If you provide any false, inaccurate, outdated, or incomplete information, or if the company has reasonable grounds to suspect so, the company reserves the right to terminate your account, suspend services, and refuse any current or future use.' },
+          s11: { title: '11. Modification of Member Terms', p1: 'The company reserves the right to modify these member terms at any time and will announce updates on the website homepage without individual notice. If you do not agree with the changes, please discontinue use of this website. Continued use constitutes acceptance of the revised terms.' },
+          s12: {
+            title: '12. Suspension of Service',
+            p1: 'The company reserves the right to suspend or interrupt services under any of the following circumstances:',
+            li1: 'If passenger count increases beyond vehicle capacity (overloading), to ensure safety and legal compliance, the driver has the right to refuse service and contact the company to cancel the order.',
+            li2: 'During necessary maintenance or construction of electronic communication equipment for the booking platform.',
+            li3: 'When force majeure events such as natural disasters prevent service delivery.',
+            li4: 'Members agree that while the company strives to maintain normal operation, system interruptions, delays, data errors, or third-party tampering may occur, and no compensation may be claimed therefor.',
+            li5: 'When incorrect order information prevents contacting the booker or passenger, no compensation or damages may be claimed.'
+          },
+          s13: { title: '13. Assumption of Risk', p1: 'Members agree that using the services of this booking platform is based on personal choice and at their own risk.' },
+          s14: { title: '14. Safekeeping and Notification Duty', p1: 'Members are responsible for safeguarding their account and password and for all activities conducted under them. Do not disclose, lend, or transfer your credentials to third parties. Notify the company immediately if unauthorized use or security breaches are discovered.' },
+          s15: {
+            title: '15. Member Data Protection',
+            p1: 'The company will not disclose a member\'s name, address, email, or other legally protected personal data without consent, except under the following circumstances:',
+            li1: 'As required by law.',
+            li2: 'Upon request by judicial or authorized government agencies through legal procedures.',
+            li3: 'To protect the property and rights of the company.',
+            li4: 'Necessary measures to protect the personal safety of other members or third parties.'
+          },
+          s16: { title: '16. Use of Member Data', p1: 'Subject to the Member Data Protection clause above, the company may use registered member data within a reasonable scope or for other lawful purposes.' },
+          s17: { title: '17. Limitation of Liability', p1: 'The company is not liable for any direct, indirect, incidental, or special damages arising from the use or inability to use the services. For paid services, liability is limited to the amount paid by the member, except where limitation is prohibited by law.' },
+          s18: { title: '18. External Links', p1: 'Links provided on the website may lead to third-party websites solely for convenience. The company does not guarantee the accuracy, completeness, or reliability of third-party content and has no agency or partnership relationship with such third parties.' },
+          s19: { title: '19. Severability', p1: 'If any part of these terms is found invalid, the validity of the remaining provisions shall not be affected.' },
+          general: {
+            title: 'General Statement',
+            p1: 'Limo Car Rental Co., Ltd. reserves the right to modify these terms at any time. Revised terms will be published on this website without separate individual notice. Continuing transactions on this website indicates your understanding and acceptance of the revised terms.',
+            p2: 'We may modify all or part of our services and revise these terms and conditions from time to time. Continued access or use of our services confirms your acceptance of the updated terms.'
+          }
+        },
+
+        // Privacy Policy Page
+        privacy: {
+          title: 'Privacy Policy',
+          intro: 'To protect your privacy, please read this Privacy Policy of Limo Car Rental Co., Ltd. carefully. This Privacy Policy may be updated from time to time. We will not reduce your rights under this policy without your consent and will always post the latest version on our website for your review.',
+          s1: {
+            title: '1. Collection, Processing, Use, and Modification of Personal Data',
+            h1: '1. Collection and Purpose of Personal Data',
+            p1: 'When you use services provided by Limo Car Rental Co., Ltd., our system collects personally identifiable information necessary to deliver the requested services. If you do not agree to provide such personal data, please discontinue using our services.',
+            h2: '2. Processing and Use of Personal Data',
+            p2: 'From the time your personal data is collected until you request deletion, it will be securely stored in our database systems for service management, telecommunications, and database administration. We may also use your data to improve or develop our services, content, and communications, including:',
+            li1: 'Operational and management needs such as auditing, data analysis, and research to improve services, customer communication, and service announcements.',
+            li2: 'Assisting us in developing, delivering, and improving our services, content, and promotions.',
+            li3: 'Sending important notices such as major updates or changes to terms and policies.',
+            h3: '3. Modification of Personal Data',
+            p3: 'You may update your personal account information at any time, provided you do not impersonate others or use another person\'s identity.',
+            h4: '4. Deletion of Personal Data',
+            p4: 'You may request deletion of your account and personal data at any time. Complete removal from servers takes some time according to system procedures, and backup systems may retain archives to prevent fraud or illegal activities.',
+            h5: '5. Rights You May Exercise in Writing',
+            r1: 'Inquire or request to review your personal data.',
+            r2: 'Request a copy of your personal data.',
+            r3: 'Request supplementation or correction.',
+            r4: 'Request cessation of collection, processing, or use.',
+            r5: 'Request deletion.'
+          },
+          s2: {
+            title: '2. Disclosure of Personal Information',
+            p1: 'Except in the following circumstances or as required by law or government authorities, Limo Car Rental Co., Ltd. will not sell, rent, trade, or transfer your personal data, traffic data, or communications to any third party without your consent:',
+            li1: 'Information or comments you voluntarily make public in profiles, chat rooms, or forums may be reposted or used by others.',
+            li2: 'Disclosure required by law, legal defense, protection of company interests, fraud prevention, policy enforcement, or protection of third-party rights, property, or safety.',
+            li3: 'Sharing necessary data with affiliates or partner vendors to provide requested services, who are required to comply with relevant laws and protect your data.',
+            li4: 'Co-branded services where you register or use a partner\'s service and consent to data sharing.',
+            li5: 'With your consent, using account activity details including traffic, communication, and transaction records; you may withdraw consent at any time.',
+            li6: 'If ownership of the company is transferred, acquired, or merged, personal data will be transferred lawfully with prior notice if a different privacy policy applies.'
+          },
+          s3: {
+            title: '3. Contact and Communication',
+            li1: 'We may occasionally ask for user experience feedback to measure and improve service quality; providing such information is always optional.',
+            li2: 'Any feedback or survey responses submitted will be used to review feedback and improve our software and systems.',
+            li3: 'We may contact you via software or SMS regarding service issues, announcements, administrative messages, or legal claims; you may not opt out of essential service notices.',
+            li4: 'We may notify you of latest service news or company updates via software or SMS; please inform us if you prefer not to receive promotional messages.',
+            li5: 'For co-branded services, emails or SMS messages may be sent by our partners on behalf of Limo Car Rental Co., Ltd.'
+          },
+          s4: {
+            title: '4. Contact Us',
+            p1: 'If you have any questions about this Privacy Policy, please contact us through our website or call our office at +886-4-2520-8777.'
           }
         }
       }
