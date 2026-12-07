@@ -362,7 +362,31 @@ class I18nManager {
         // 評價區塊
         testimonials: {
           title: '客戶的聲音',
-          subtitle: '您的滿意是我們前進的最大動力。'
+          subtitle: '您的滿意是我們前進的最大動力。',
+          item1: {
+            quote: '司機大哥人很好，開車技術也很棒，讓我們在旅途中感到非常安心。車內空間寬敞，座椅舒適，下次有機會一定會再選擇利盟！',
+            author: '– 志明（Google 評論）'
+          },
+          item2: {
+            quote: '第一次使用利盟的露營車服務，車況非常好，設備齊全。客服人員很專業，事前說明得很詳細，讓我們的家庭旅行留下美好回憶！',
+            author: '– 美惠（露營車租賃客戶）'
+          },
+          item3: {
+            quote: '搬家時租借貨車，車況新穎，價格合理。司機還主動幫忙搬運重物，服務超出預期。推薦給需要貨車服務的朋友！',
+            author: '– 建華（貨車租賃客戶）'
+          },
+          item4: {
+            quote: '機場接送準時又舒適，司機路線很熟悉，還會主動介紹台中的景點。價格透明，沒有額外費用，非常值得信賴的服務！',
+            author: '– 雅雯（機場接送客戶）'
+          },
+          item5: {
+            quote: '公司聚餐包車使用，Toyota Granvia的空間很大，大家坐得很舒服。司機很有禮貌，開車也很穩，整體體驗很好！',
+            author: '– 永豐（企業包車客戶）'
+          },
+          item6: {
+            quote: '線上預約系統很方便，客服回覆很快。用車當天司機提前到達，服務態度親切專業。會持續使用利盟的服務！',
+            author: '– 淑芬（Line 客服評價）'
+          }
         },
 
         // FAQ 區塊
@@ -830,6 +854,101 @@ class I18nManager {
             services: 'View Our Services'
           }
         },
+
+        // Info Bar
+        info: {
+          phone: 'Customer Service',
+          hours: 'Business Hours',
+          address: {
+            title: 'Company Address',
+            detail: 'No. 66, Sec. 7, Fengyuan Blvd., Fengyuan Dist., Taichung City'
+          }
+        },
+
+        // USP Section
+        usp: {
+          reliable: {
+            title: 'Safe & Reliable',
+            desc: 'Experienced drivers with regularly maintained and cleaned vehicles for a worry-free trip.'
+          },
+          fast: {
+            title: 'Fast Booking',
+            desc: 'Instant online booking with prompt customer service response—saving you time and effort.'
+          },
+          legal: {
+            title: 'Licensed Operation',
+            desc: 'Legally insured with passenger liability coverage to protect every journey you take.'
+          }
+        },
+
+        // Services Section
+        services: {
+          title: 'Our Services',
+          subtitle: 'Whether for business travel, family trips, or cargo transport, Limo offers the best solution for you.'
+        },
+        service: {
+          airport: {
+            title: 'Airport Transfer',
+            desc: 'Private transfer with punctual arrival for a comfortable, hassle-free ride.',
+            cta: 'Book Now'
+          },
+          tour: {
+            title: 'Chartered Tours',
+            desc: 'Customized itineraries and flexible planning to explore Taiwan with ease.',
+            cta: 'Online Booking'
+          },
+          rv: {
+            title: 'RV Rental',
+            desc: 'Travel with your home on wheels and enjoy unrestricted freedom.',
+            cta: 'View RVs'
+          },
+          truck: {
+            title: 'Truck Rental',
+            desc: 'Your best partner for self-moving and cargo transportation.',
+            cta: 'Learn More'
+          }
+        },
+
+        // Vehicles Section
+        vehicles: {
+          title: 'Featured Vehicles',
+          subtitle: 'We offer a diverse selection of high-quality vehicles to meet your various needs.',
+          filter: {
+            all: 'All',
+            business: 'Business Transfer',
+            rv: 'RV Camping',
+            truck: 'Cargo Transport'
+          },
+          more: 'View More Vehicles'
+        },
+        vehicle: {
+          granvia: {
+            category: 'Luxury Business Choice',
+            seats: '6–8 Passengers',
+            use: 'Airport Transfer / Business Charter'
+          },
+          rv: {
+            title: 'Campervan / RV',
+            category: 'Outdoor Explorer',
+            features: 'Double Beds | Parking AC | Mini Kitchen',
+            use: 'Family Travel / Car Camping'
+          },
+          truck: {
+            title: 'Canter Cargo Truck',
+            category: 'Cargo Helper',
+            capacity: 'Payload: ~3.5 tons',
+            use: 'Self-Moving / Cargo Transport'
+          },
+          cta: {
+            book: 'Online Booking',
+            contact: 'Reserve Now',
+            specs: 'View Specs',
+            reserve: 'Online Booking',
+            quick: 'Quick Reserve'
+          }
+        },
+
+        // RV Rental Page
         rv: {
           hero: {
             title1: 'Start Your',
@@ -958,19 +1077,6 @@ class I18nManager {
             deposit: 'Deposit:',
             passengers: 'Passengers:',
             beds: 'Beds:'
-          },
-          truck: {
-            title: 'Cargo Truck',
-            category: 'Cargo Helper',
-            capacity: 'Capacity: ~3.5 tons',
-            use: 'Self-Moving / Cargo Transport'
-          },
-          cta: {
-            book: 'Online Booking',
-            contact: 'Reserve Now',
-            specs: 'View Specs',
-            reserve: 'Online Booking',
-            quick: 'Quick Reserve'
           }
         },
 
@@ -997,7 +1103,7 @@ class I18nManager {
         about: {
           title: 'Since 1990,<br>Your Best Transportation Partner',
           quote: 'We always uphold the principle of "Customer First, Service First".',
-          desc: '利盟小客車租賃 provides comprehensive car services including rental, point-to-point transfer, and charter tours. As your transportation expert, we are committed to making every journey safer, more comfortable, and more convenient.',
+          desc: 'Limo Car Rental provides comprehensive car services including rental, point-to-point transfer, and charter tours. As your transportation expert, we are committed to making every journey safer, more comfortable, and more convenient.',
           feature1: 'Transparent pricing with clear processes',
           feature2: 'New vehicles with clean and comfortable interiors',
           feature3: 'Dedicated service with fast communication'
@@ -1006,7 +1112,31 @@ class I18nManager {
         // Testimonials Section
         testimonials: {
           title: 'Customer Reviews',
-          subtitle: 'Your satisfaction is our greatest motivation.'
+          subtitle: 'Your satisfaction is our greatest motivation.',
+          item1: {
+            quote: 'The driver was very kind and skilled, making us feel completely safe throughout the trip. The interior was spacious and the seats were comfortable. We will definitely choose Limo again!',
+            author: '– Chih-Ming (Google Review)'
+          },
+          item2: {
+            quote: 'First time using Limo\'s RV rental service—the vehicle was in great condition and fully equipped. The staff was professional and explained everything in detail beforehand, giving our family trip wonderful memories!',
+            author: '– Mei-Hui (RV Rental Customer)'
+          },
+          item3: {
+            quote: 'Rented a truck for moving—the vehicle was new and reasonably priced. The driver even proactively helped carry heavy items, exceeding our expectations. Highly recommended for anyone needing truck services!',
+            author: '– Chien-Hua (Truck Rental Customer)'
+          },
+          item4: {
+            quote: 'The airport transfer was punctual and comfortable. The driver knew the routes well and even recommended Taichung attractions. Transparent pricing with no hidden fees—a truly trustworthy service!',
+            author: '– Ya-Wen (Airport Transfer Customer)'
+          },
+          item5: {
+            quote: 'Chartered a vehicle for our company dinner—the Toyota Granvia was spacious and comfortable for everyone. The driver was polite and drove very smoothly. Great overall experience!',
+            author: '– Yung-Feng (Corporate Charter Customer)'
+          },
+          item6: {
+            quote: 'The online booking system is very convenient and customer service replies quickly. On the day of the trip, the driver arrived early with a friendly and professional attitude. Will keep using Limo\'s service!',
+            author: '– Shu-Fen (LINE Customer Review)'
+          }
         },
 
         // FAQ Section
@@ -1037,12 +1167,12 @@ class I18nManager {
         // News Section
         news: {
           title: 'Latest News',
-          subtitle: 'Stay updated with 利盟\'s latest information, promotions, and service announcements.'
+          subtitle: 'Stay updated with Limo\'s latest information, promotions, and service announcements.'
         },
 
         // Footer
         footer: {
-          company: '利盟小客車租賃有限公司',
+          company: 'Limo Car Rental Co., Ltd.',
           contact: {
             title: 'Contact Us',
             phone: 'Phone',
@@ -1071,7 +1201,7 @@ class I18nManager {
             call: 'Call Now',
             contact: 'Contact Us'
           },
-          copyright: 'Copyright © 利盟小客車租賃有限公司',
+          copyright: 'Copyright © Limo Car Rental Co., Ltd.',
           meta: {
             privacy: 'Privacy Policy',
             terms: 'Terms of Service',
