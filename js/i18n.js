@@ -316,9 +316,9 @@ class I18nManager {
             use: '家庭旅遊 / 車泊露營'
           },
           truck: {
-            title: '堅達貨車',
+            title: 'HINO 300 5噸貨車',
             category: '載貨好幫手',
-            capacity: '載重約 3.5 噸',
+            capacity: '載重約 5 噸',
             use: '自助搬家 / 貨物運輸'
           },
           cta: {
@@ -1006,6 +1006,196 @@ class I18nManager {
             title: '四、聯繫我們',
             p1: '如果您有任何關於隱私權政策的問題，請隨時利用利盟小客車租賃有限公司網站系統或撥打公司電話將意見回饋給我們；公司連絡電話:+886-4-25208777。'
           }
+        },
+
+        // 分頁標題
+        pageTitle: {
+          home: '利盟租車 – 機場接送 | 露營車出租 | 貨車出租',
+          rv: '露營車出租 - 開啟您的自由旅程 | 利盟租車',
+          truck: '貨車出租與價目 | 利盟租車',
+          vehicles: '交通接送車型介紹 | 利盟租車',
+          contact: '聯絡我們 | 利盟租車',
+          flight: '航班查詢 | 利盟租車',
+          faq: '常見問答 | 利盟租車',
+          truckRules: '貨車出租規範 | 利盟租車',
+          rvRules: '露營車出租規範 | 利盟租車',
+          terms: '服務條款 | 利盟租車',
+          privacy: '隱私權政策 | 利盟租車',
+          thankYou: '訊息已送出 | 利盟租車'
+        },
+
+        // 常見問答頁面
+        faqPage: {
+          title: '常見問答',
+          subtitle: '關於我們的服務，您可能會有的疑問。',
+          q1: {
+            q: '小客車租賃暨附帶駕駛使用服務規範為何？',
+            a1: '「利盟小客車租賃有限公司」的客戶，同意其訂車行為以「利盟小客車租賃有限公司」所示之線上訂車資料為準，如有任何糾紛產生，以該線上訂車資料為認定標準。',
+            a2: '欲在線上訂車的客戶，須遵守「利盟小客車租賃有限公司」各項交易規定並同意遵守下列內容所示之約定。客戶資料如有變更時（如地址、電話），應即刻更正其所留存的資料，並不得以資料不符為理由，否認其訂車行為或拒絕付款。',
+            a3: '本內容如有調整時，雙方同意遵守調整後之約定。如果您不同意「利盟小客車租賃有限公司」的內容，請勿繼續使用線上訂車系統服務。如果您繼續使用線上訂車系統服務，則表示您同意並接受本系統之任何修改。'
+          },
+          q2: { q: '可以提前多久預訂？', a: '出發前48小時的任何時間皆可訂車。' },
+          q3: { q: '如何取消已預定？', a: '請在出發前48小時前來電至 04-25208777 由專人為您取消預訂。' },
+          q4: { q: '目前的預訂方式', a: '可由本公司客服報價後取得匯款資訊或專屬付款連結使用信用卡結帳。' },
+          q5: { q: '取消預定的費用是多少?', a: '無需任何費用，我們提供全額退款。然而您必須在出發前48小時前取消，若超過該指定時間，將不提供任何退費。若為天災因素可享全額退款。' },
+          q6: {
+            q: '可以攜帶多少行李?',
+            a1: '確切行李攜帶數量與車型選擇相關，請試著選擇不同的車型達到行李放置數量的需求。若攜帶行李箱時，尺寸以28吋以下為主。如有特殊的需求，請在預訂之前與我們聯繫。',
+            a2: '請注意：如果您有攜帶折疊式嬰兒車或折疊式輪椅或其他特殊需求，請在預訂之前與我們聯繫，以確保車輛的行李擺放空間符合您的需要。'
+          },
+          q7: { q: '行李如果在接送過程中的損壞怎麼辦?', a: '行李由您自行保管的，本公司僅協助安置但不負理賠的責任，除非該行李之損壞或遺失是由於本公司人員的疏失所造成。' },
+          q8: { q: '選擇人數時，嬰兒也算在內嗎?', a: '12歲以下孩童皆算在內，並且依據法規必須選擇兒童安全座椅。' },
+          q9: {
+            q: '司機的等待時間?',
+            a1: '司機等待時間為預約時間後30分鐘內，若您需更多時間請聯繫客服中心。',
+            a2Label: '送機：',
+            a2: '等候 15 分鐘以半小時計費，等候超過 30 分鐘未滿一小時者則以一小時計費。逾時費用：八人座車 1H/400 元，四人座車 1H/300 元。',
+            a3Label: '接機：',
+            a3: '駕駛依訂車人指定時間接機最長等候時間為 90 分鐘；經向訂車人確認後，駕駛人員得離開，「利盟小客車租賃有限公司」並將依約向訂車人請領該次約定之款項。',
+            a4: '如臨時更換地點，請與本公司聯繫，將依更換後的地點重新計費。',
+            a5: '如司機遲到，煩請立即來電通知客服 04-25208777，我們會立即為您重新派車，或協助您解決問題。'
+          },
+          q10: { q: '跟一般叫車服務有什麼不一樣?', a: '用車前48小時預約制，不提供當日、前日預約以及機場接送服務依據航班起降時間為準，計算超時費用。' }
+        },
+
+        // 貨車出租規範頁面
+        truckRules: {
+          title: '貨車出租規範',
+          s1: {
+            title: '承租人資格及證件說明',
+            li1: '承租人須年滿18歲，取車需出示中華民國身分證及有效駕照，並以信用卡、現金付款。',
+            li2: '本國國民：身分證、駕照。',
+            li3: '非本國國民：',
+            li3a: '入境30天內還車：護照、互惠國有效國際駕照、原國駕照、信用卡。',
+            li3aLink: '查詢互惠國',
+            li3b: '無法於30天內還車：護照、國際駕照簽證或台灣本國駕照、信用卡。'
+          },
+          s2: {
+            title: '平假日定義',
+            li1: '平日：週一至週四',
+            li2: '假日：週五至週日、國定假日及前一日'
+          },
+          s3: {
+            title: '租車內容說明',
+            li1: '日租金：24小時制。逾時歸還：每小時收訂價1/10日租金，逾6小時以一日租金計算。如需續租請提前通知本公司。',
+            li2: '日租限行：400KM，超過部分每KM加收$10。',
+            li3: '道路通行費：由遠通電收計算還車時結算。',
+            li4: '保險：僅提供強制險，建議可另行投保責任險。'
+          },
+          s4: {
+            title: '承租人責任與義務',
+            li1: '承租期間產生之停車費、交通罰單、損失等自行負責。',
+            li2: '須善良管理車輛，若有瑕疵請即時告知，行駛超過40KM或1小時仍計算日租金。'
+          },
+          s5: {
+            title: '預約訂車',
+            li1Prefix: '官方LINE ',
+            li1Suffix: ' 或電子表單預約，客服確認車款＋付訂金30%才算預約成功。',
+            li2: '更改取車日：請10天前電話聯繫，可更改1次，三個月內有效。',
+            li3: '更改訂車人資料：請10天前聯絡利盟客服。',
+            li4: '取消：須依定型化契約規範辦理。'
+          },
+          s6: {
+            title: '取消訂單手續費說明',
+            th1: '取消時點',
+            th2: '退還訂金',
+            r1a: '當日取消/未通知', r1b: '不退訂金',
+            r2a: '取車日前1日內', r2b: '退20%',
+            r3a: '2-3日前', r3b: '退30%',
+            r4a: '4-6日前', r4b: '退40%',
+            r5a: '7-9日前', r5b: '退50%',
+            r6a: '10日前(含)', r6b: '退100%',
+            fee: '取消時，需自行負擔退款手續費：匯費+行政費共100元，刷卡退費3%。'
+          },
+          s7: {
+            title: '取車與還車',
+            li1: '取車：繳交身分證與駕照辦理簽約，由服務人員說明車況、陪同檢查外觀，繳交押金10,000元始可取車。',
+            li2: '還車：還車時請保持車內整潔，否則酌收清潔費NT$2,000。車輛無損後全數退還押金。',
+            note: '※ 未盡事宜依定型化契約為主'
+          }
+        },
+
+        // 露營車出租規範頁面
+        rvRules: {
+          title: '露營車出租規範',
+          subtitle: '詳細了解露營車租賃相關規範，確保您的租車體驗安心順利。',
+          s1: {
+            title: '承租人資格及證件說明',
+            p1: '承租人須年滿18歲，取車時須出示中華民國身分證及個人有效駕照，並以信用卡、現金付款取車。承租人須備以下證明文件，始得承租車輛。',
+            h1: '本國國民',
+            li1: '身分證',
+            li2: '駕照',
+            h2: '非本國國民',
+            h2a: '於入境 30 天內還車者，租車時須出示：',
+            li3: '護照',
+            li4: '互惠國所發有效之國際駕照',
+            li5: '原國駕照',
+            li6: '信用卡(有效期限六個月以上)',
+            h2b: '無法於入境 30 天之內還車者，租車時須出示：',
+            li7: '護照',
+            li8: '國際駕照簽證或台灣本國駕照',
+            li9: '信用卡(有效期限六個月以上)'
+          },
+          s2: {
+            title: '平假日定義說明',
+            h1: '假日定義',
+            p1: '星期五六日，政府公告之國定假日及連續假日',
+            h2: '平日定義',
+            p2: '星期一至星期四'
+          },
+          s3: {
+            title: '租車內容說明',
+            h0: '日租金、行駛里程、道路通行費',
+            h1: '日租金',
+            p1: '日租金為24小時制，若逾時歸還，逾1小時以上者，每小時收取訂價十分之一日租金，逾6小時以上者，以一日(24H)租金計算。承租人如欲續租，敬請在約定還車時間前通知本公司(本公司保留是否續租之權利)，租金不含油料、保險、過路費、停車費等。',
+            h2: '行駛里程',
+            p2: '日租限行里程400KM，如有超過需加收1KM/新台幣10元。',
+            h3: '道路通行費',
+            p3: '短租車輛租約期間所產生之通行費，將由遠通電收計算於還車時收取費用。',
+            h4: '保險',
+            p4: '本公司之車輛均僅提供強制險，建議取車時另行投保責任保險，責任保險可以自行上網投保，明台產物、吉時保、富邦產險、新安東京海上。'
+          },
+          s4: {
+            title: '承租人應負之責任及義務',
+            li1: '承租期間衍生之停車費、交通罰鍰及交通違規導致之費用或車輛損失皆由承租人負擔。',
+            li2: '承租人應盡善良管理人之義務使用及維護本車輛。',
+            li3: '車輛若有瑕疵或操作不良時，請立即告知，行駛超過40KM或1小時後，將仍須負擔日租金。'
+          },
+          s5: {
+            title: '預約訂車',
+            p1: '預約訂車可透過本公司官方LINE: @limo86536170 或透過電子表單線上預約，經本公司客服人員確認車款後並支付租金總額30%訂金，始得預約成功並保留車輛。',
+            h1: '變更取車日期',
+            p2: '如欲更改取車日期，請於十天前與本公司客服人員電話(04-25208777)聯繫更改日期，更改之日期以三個月內指定日期有效(以一次更改為限、六個月內有效)。',
+            h2: '變更訂車人資料',
+            p3: '如欲更改訂車人或取車人資料請於十天前與利盟/RuTrip露營車客服人員電話聯繫更改人員資料(以一次更改為限、六個月內有效)。',
+            h3: '取消租車',
+            p4: '預訂後如欲取消租車，需提前聯繫利盟租車/RuTrip露營車客服人員，按行政院消費者保護處公布小客車租賃定型化契約範本等規定辦理。'
+          },
+          s6: {
+            title: '取消訂單手續費收取說明',
+            p1: '承租人未依約定時間取車，則依下表向承租人酌收營業損失費用。',
+            h1: '取消交易須酌收營業損失：',
+            th1: '取消時間',
+            th2: '退還訂金比例',
+            r1a: '於預定取車日當日或不通知取消', r1b: '不退還訂金',
+            r2a: '於預定取車日前1日內取消(不含取車當日)', r2b: '退還訂金20%',
+            r3a: '於預定取車日前2-3日前取消(不含取車當日)', r3b: '退還訂金30%',
+            r4a: '於預定取車日前4-6日前取消(不含取車當日)', r4b: '退還訂金40%',
+            r5a: '於預定取車日前7-9日前取消(不含取車當日)', r5b: '退還訂金50%',
+            r6a: '於預定取車日10日前(含第10日)取消(不含取車當日)', r6b: '退還訂金100%',
+            fee: '如欲取消訂單，需支付行政作業費與匯款手續費共100元以及刷卡退費手續費3%。'
+          },
+          s7: {
+            title: '露營車取車',
+            li1: '繳交身分證及有效駕駛執照由本公司辦理定型化契約簽訂手續。',
+            li2: '由本公司服務人員說明車輛使用方式、注意事項，並陪同檢查車輛外觀有無受損，並繳交車輛押金新台幣10,000元後完成取車。'
+          },
+          s8: {
+            title: '露營車還車',
+            li1: '還車時請確認污水箱已清空、垃圾、廚餘妥當清理並確認車內環境乾淨整潔，如還車時未維持車內整潔，公司會依狀況酌收清潔費用新台幣 2,000 元。',
+            li2: '押金於還車時，經檢查車輛無損後全數退還。',
+            note: '※ 未盡事宜依定型化契約為主'
+          }
         }
       },
 
@@ -1110,9 +1300,9 @@ class I18nManager {
             use: 'Family Travel / Car Camping'
           },
           truck: {
-            title: 'Canter Cargo Truck',
+            title: 'HINO 300 5-Ton Truck',
             category: 'Cargo Helper',
-            capacity: 'Payload: ~3.5 tons',
+            capacity: 'Payload: ~5 tons',
             use: 'Self-Moving / Cargo Transport'
           },
           cta: {
@@ -1942,6 +2132,196 @@ class I18nManager {
           s4: {
             title: '4. Contact Us',
             p1: 'If you have any questions about this Privacy Policy, please contact us through our website or call our office at +886-4-2520-8777.'
+          }
+        },
+
+        // Page Titles
+        pageTitle: {
+          home: 'Limo Car Rental – Airport Transfer | RV Rental | Truck Rental',
+          rv: 'RV Rental - Start Your Freedom Journey | Limo Car Rental',
+          truck: 'Truck Rental & Pricing | Limo Car Rental',
+          vehicles: 'Transfer Vehicles | Limo Car Rental',
+          contact: 'Contact Us | Limo Car Rental',
+          flight: 'Flight Search | Limo Car Rental',
+          faq: 'FAQ | Limo Car Rental',
+          truckRules: 'Truck Rental Regulations | Limo Car Rental',
+          rvRules: 'RV Rental Regulations | Limo Car Rental',
+          terms: 'Terms of Service | Limo Car Rental',
+          privacy: 'Privacy Policy | Limo Car Rental',
+          thankYou: 'Message Sent | Limo Car Rental'
+        },
+
+        // FAQ Page
+        faqPage: {
+          title: 'Frequently Asked Questions',
+          subtitle: 'Common questions about our rental and transfer services.',
+          q1: {
+            q: 'What are the service regulations for car rental with driver?',
+            a1: 'Customers of Limo Car Rental Co., Ltd. agree that their reservations are governed by the online booking details displayed on our platform. In the event of any dispute, those booking records shall serve as the basis for determination.',
+            a2: 'Customers booking online must comply with all transaction rules and terms. If personal details (such as address or phone number) change, customers must update them immediately and may not deny bookings or refuse payment due to outdated information.',
+            a3: 'If these terms are updated, both parties agree to follow the revised terms. If you do not agree, please discontinue using the online booking system. Continued use indicates your acceptance of any modifications.'
+          },
+          q2: { q: 'How far in advance can I book?', a: 'You can book anytime at least 48 hours before departure.' },
+          q3: { q: 'How do I cancel an existing reservation?', a: 'Please call 04-2520-8777 at least 48 hours before departure and our staff will assist you with cancellation.' },
+          q4: { q: 'What are the current booking and payment methods?', a: 'After receiving a quote from our customer service, you can pay via bank transfer or through a dedicated credit card payment link.' },
+          q5: { q: 'What is the cancellation fee?', a: 'There is no cancellation fee and we offer a full refund if cancelled at least 48 hours before departure. Cancellations made within 48 hours are non-refundable, except in cases of natural disasters.' },
+          q6: {
+            q: 'How much luggage can I bring?',
+            a1: 'Luggage capacity depends on the vehicle model selected. Standard suitcase size is up to 28 inches. Please choose a suitable vehicle or contact us before booking if you have special luggage needs.',
+            a2: 'Note: If you are bringing a foldable stroller, foldable wheelchair, or other special items, please inform us before booking to ensure sufficient trunk space.'
+          },
+          q7: { q: 'What if luggage is damaged during the transfer?', a: 'Passengers are responsible for their own luggage. We assist with loading and unloading but are not liable for damage or loss unless caused by our staff\'s negligence.' },
+          q8: { q: 'Do infants count toward the passenger limit?', a: 'Yes, all children under 12 count toward passenger capacity and must use a child safety seat as required by law.' },
+          q9: {
+            q: 'How long will the driver wait?',
+            a1: 'The driver will wait up to 30 minutes past the scheduled pickup time. Please contact customer service if you need more time.',
+            a2Label: 'Airport Drop-off: ',
+            a2: 'Waiting 15 minutes is billed as half an hour; waiting over 30 minutes up to 1 hour is billed as 1 hour. Overtime rates: NT$400/hr for 8-seaters, NT$300/hr for 4-seaters.',
+            a3Label: 'Airport Pickup: ',
+            a3: 'The driver waits up to 90 minutes from the scheduled pickup time. After confirming with the booker, the driver may depart and the agreed fare will still apply.',
+            a4: 'If you need to change the destination on short notice, please contact us to recalculate the fare.',
+            a5: 'If the driver is late, please call customer service at 04-2520-8777 immediately and we will dispatch another vehicle or resolve the issue right away.'
+          },
+          q10: { q: 'How is this different from regular ride-hailing apps?', a: 'We operate by advance reservation at least 48 hours prior (no same-day or next-day walk-in orders), and airport transfers track actual flight arrival/departure times for overtime calculation.' }
+        },
+
+        // Truck Rental Regulations Page
+        truckRules: {
+          title: 'Truck Rental Regulations',
+          s1: {
+            title: 'Renter Eligibility & Required Documents',
+            li1: 'Renters must be at least 18 years old and present a valid Taiwan ID and driver\'s license at pickup, paying by credit card or cash.',
+            li2: 'Taiwan Citizens: National ID and driver\'s license.',
+            li3: 'Foreign Nationals:',
+            li3a: 'Returning within 30 days of entry: Passport, valid International Driving Permit (reciprocal countries), home driver\'s license, and credit card.',
+            li3aLink: 'Check Reciprocal Countries',
+            li3b: 'Returning after 30 days of entry: Passport, IDP visa permit or Taiwan driver\'s license, and credit card.'
+          },
+          s2: {
+            title: 'Weekday & Weekend Definitions',
+            li1: 'Weekdays: Monday to Thursday',
+            li2: 'Weekends/Holidays: Friday to Sunday, national holidays, and the day before a holiday'
+          },
+          s3: {
+            title: 'Rental Details',
+            li1: 'Daily Rate: 24-hour basis. Overtime: 1/10 of the daily rate per hour; over 6 hours is billed as a full day. Please notify us in advance to extend.',
+            li2: 'Mileage Limit: 400 km/day; excess mileage is charged at NT$10/km.',
+            li3: 'Highway Tolls: Calculated via eTag (FETC) and settled upon vehicle return.',
+            li4: 'Insurance: Compulsory insurance only; additional liability insurance is recommended.'
+          },
+          s4: {
+            title: 'Renter Responsibilities & Obligations',
+            li1: 'Renters are responsible for all parking fees, traffic tickets, and damages incurred during the rental period.',
+            li2: 'Renters must care for the vehicle properly and report any defects immediately; driving over 40 km or 1 hour incurs the daily rental fee.'
+          },
+          s5: {
+            title: 'Booking & Modifications',
+            li1Prefix: 'Book via official LINE ',
+            li1Suffix: ' or online form. Booking is confirmed once staff verifies availability and a 30% deposit is paid.',
+            li2: 'Change Pickup Date: Call at least 10 days in advance (1 change allowed, valid within 3 months).',
+            li3: 'Change Booker Details: Contact Limo customer service at least 10 days in advance.',
+            li4: 'Cancellation: Handled in accordance with Taiwan\'s Standard Car Rental Contract.'
+          },
+          s6: {
+            title: 'Cancellation Fee Schedule',
+            th1: 'Cancellation Notice',
+            th2: 'Deposit Refund',
+            r1a: 'Same day / No-show', r1b: 'No refund',
+            r2a: 'Within 1 day before pickup', r2b: '20% refund',
+            r3a: '2–3 days before pickup', r3b: '30% refund',
+            r4a: '4–6 days before pickup', r4b: '40% refund',
+            r5a: '7–9 days before pickup', r5b: '50% refund',
+            r6a: '10+ days before pickup', r6b: '100% refund',
+            fee: 'Cancellation refunds are subject to a NT$100 transfer/admin fee, or a 3% fee for credit card refunds.'
+          },
+          s7: {
+            title: 'Pickup & Return',
+            li1: 'Pickup: Present ID and driver\'s license to sign the contract, inspect the vehicle with staff, and pay a NT$10,000 security deposit.',
+            li2: 'Return: Keep the interior clean or a NT$2,000 cleaning fee will apply. The deposit is refunded in full once the vehicle passes inspection.',
+            note: '* Any matters not covered herein are governed by the Standard Car Rental Contract.'
+          }
+        },
+
+        // RV Rental Regulations Page
+        rvRules: {
+          title: 'RV Rental Regulations',
+          subtitle: 'Learn the full RV rental guidelines to ensure a safe and smooth journey.',
+          s1: {
+            title: 'Renter Eligibility & Required Documents',
+            p1: 'Renters must be at least 18 years old, present a valid ID and driver\'s license at pickup, and pay by credit card or cash. The following documents are required:',
+            h1: 'Taiwan Citizens',
+            li1: 'National ID',
+            li2: 'Driver\'s License',
+            h2: 'Foreign Nationals',
+            h2a: 'Returning within 30 days of entry:',
+            li3: 'Passport',
+            li4: 'Valid International Driving Permit (reciprocal countries)',
+            li5: 'Home Country Driver\'s License',
+            li6: 'Credit Card (valid for at least 6 months)',
+            h2b: 'Unable to return within 30 days of entry:',
+            li7: 'Passport',
+            li8: 'IDP Visa Permit or Taiwan Driver\'s License',
+            li9: 'Credit Card (valid for at least 6 months)'
+          },
+          s2: {
+            title: 'Weekday & Weekend Definitions',
+            h1: 'Weekends & Holidays',
+            p1: 'Friday, Saturday, Sunday, government-announced national holidays, and consecutive holidays',
+            h2: 'Weekdays',
+            p2: 'Monday to Thursday'
+          },
+          s3: {
+            title: 'Rental Details',
+            h0: 'Daily Rate, Mileage, and Tolls',
+            h1: 'Daily Rate',
+            p1: 'Calculated on a 24-hour basis. Late returns over 1 hour are charged 1/10 of the daily rate per hour; over 6 hours is billed as a full day (24H). Please notify us in advance to extend (subject to availability). Rates exclude fuel, insurance, tolls, and parking.',
+            h2: 'Mileage Limit',
+            p2: 'Limited to 400 km/day; excess mileage is charged at NT$10/km.',
+            h3: 'Highway Tolls',
+            p3: 'Tolls incurred during the rental period are calculated via eTag (FETC) and settled upon return.',
+            h4: 'Insurance',
+            p4: 'All vehicles include compulsory insurance only. Renters are encouraged to purchase additional liability insurance online (e.g., MSIG Mingtai, JiShiBao, Fubon, Tokio Marine Newa).'
+          },
+          s4: {
+            title: 'Renter Responsibilities & Obligations',
+            li1: 'All parking fees, traffic fines, violation costs, or vehicle damages during the rental period are borne by the renter.',
+            li2: 'Renters must exercise due care in operating and maintaining the vehicle.',
+            li3: 'Please report any vehicle defect or malfunction immediately; driving over 40 km or 1 hour still incurs the daily rental fee.'
+          },
+          s5: {
+            title: 'Booking & Modifications',
+            p1: 'Book via official LINE (@limo86536170) or our online form. Your reservation is confirmed and vehicle reserved once staff confirms availability and a 30% deposit is paid.',
+            h1: 'Change Pickup Date',
+            p2: 'To change your pickup date, call customer service (04-2520-8777) at least 10 days in advance (1 change allowed, valid within 3–6 months).',
+            h2: 'Change Booker Details',
+            p3: 'To change booker or driver information, call Limo/RuTrip customer service at least 10 days in advance (1 change allowed, valid within 6 months).',
+            h3: 'Cancel Reservation',
+            p4: 'To cancel after booking, contact Limo/RuTrip customer service in advance. Cancellations follow Taiwan\'s Standard Passenger Car Rental Contract regulations.'
+          },
+          s6: {
+            title: 'Cancellation Fee Schedule',
+            p1: 'If the renter fails to pick up the vehicle as scheduled, cancellation fees apply as follows:',
+            h1: 'Deposit Refund Schedule:',
+            th1: 'Cancellation Notice',
+            th2: 'Deposit Refund Rate',
+            r1a: 'Same day / No-show', r1b: 'No refund',
+            r2a: 'Within 1 day before pickup (excl. pickup day)', r2b: '20% deposit refund',
+            r3a: '2–3 days before pickup (excl. pickup day)', r3b: '30% deposit refund',
+            r4a: '4–6 days before pickup (excl. pickup day)', r4b: '40% deposit refund',
+            r5a: '7–9 days before pickup (excl. pickup day)', r5b: '50% deposit refund',
+            r6a: '10+ days before pickup (excl. pickup day)', r6b: '100% deposit refund',
+            fee: 'Cancelled orders incur a NT$100 admin/transfer fee and a 3% credit card refund processing fee.'
+          },
+          s7: {
+            title: 'RV Pickup',
+            li1: 'Present your ID and valid driver\'s license to complete the Standard Car Rental Contract.',
+            li2: 'Our staff will brief you on vehicle operation, inspect the exterior with you, and collect a NT$10,000 security deposit before handover.'
+          },
+          s8: {
+            title: 'RV Return',
+            li1: 'Ensure the wastewater tank is emptied, trash and food waste are cleared, and the interior is clean; otherwise a NT$2,000 cleaning fee will apply.',
+            li2: 'The security deposit is refunded in full upon return after confirming no damage.',
+            note: '* Any matters not covered herein are governed by the Standard Car Rental Contract.'
           }
         }
       }
