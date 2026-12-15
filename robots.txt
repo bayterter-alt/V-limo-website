@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /test-google-forms.html
+Disallow: /entry-id-checker.html
+Disallow: /updated-contact-form.html
+
+Sitemap: https://www.v-limo.com.tw/sitemap.xml
