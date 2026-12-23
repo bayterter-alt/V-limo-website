@@ -47,6 +47,25 @@
   },
   "news": [
     {
+      "id": 7,
+      "title": {
+        "zh-TW": "【春節限定】除夕最後取車！5天4夜價格，享受6天5夜旅行 🚐✨",
+        "en": "[Lunar New Year Special] Final Pickup on Eve! Pay for 5D4N, Enjoy 6D5N 🚐✨"
+      },
+      "summary": {
+        "zh-TW": "今年春節不玩複雜折扣，直接幫你把假期拉長：原 5 天 4 夜價 NT$11,900，免費多贈 1 天！把多出來的一天，留給星空與最重要的人。",
+        "en": "No complicated discounts this Lunar New Year—we're extending your holiday directly! Pay the 5D4N rate of NT$11,900 and get 1 extra day free (6D5N total)."
+      },
+      "content": {
+        "zh-TW": "過年出遊，時間常常比預算更不夠用。<br><br>今年春節不玩複雜折扣，直接幫你把假期拉長：<br>5 天 4 夜的價格，享受 6 天 5 夜的旅行。<br>多出來的一天，想多睡一小時或多停一個景點，都不用趕。<br><br>・方案內容：原 5 天 4 夜價 NT$11,900，免費多贈 1 天（共 6 天 5 夜）<br>・最後取車日：除夕當天<br>・預約方式：直接私訊粉專確認檔期<br><br>過年檔期有限，已經有出發打算的話，可以先私訊幫你留位置。",
+        "en": "When traveling during Lunar New Year, time is often tighter than budget.<br><br>This Lunar New Year, no complicated discounts—we're simply extending your holiday:<br>Pay the 5-day, 4-night price and enjoy a 6-day, 5-night trip.<br>With an extra day, whether you want to sleep in an extra hour or add one more scenic stop, there's no need to rush.<br><br>• Plan Details: Standard 5D4N rate of NT$11,900 with 1 extra day FREE (6D5N total)<br>• Final Pickup Date: Lunar New Year's Eve<br>• How to Book: Direct message our Facebook page to confirm availability<br><br>Holiday slots are limited—if you already have travel plans, message us early to reserve your spot."
+      },
+      "category": "promotion",
+      "date": "2026-12-23",
+      "featured": true,
+      "image": "/img/uploads/cny-6d5n-promo.jpg"
+    },
+    {
       "id": 6,
       "title": {
         "zh-TW": "【春節公告】租車優惠方案出爐！最低 $5688 起 🧧",
